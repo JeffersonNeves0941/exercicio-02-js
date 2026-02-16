@@ -10,7 +10,12 @@ function fazerCalculo (valor1, valor2, operador){
         return multiplicar.toFixed(2)
     }else if(operador =="dividir"){
         let dividir = Number(valor1) / Number(valor2)
-        return dividir.toFixed(2)
+        if (valor1 == 0 || valor2 == 0){
+            console.log("Nao é possivél dividir por 0")
+            return false
+        }else{
+            return dividir.toFixed(2)
+        }
         }else{
         console.log("Operador invalido")
         return false

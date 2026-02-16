@@ -24,7 +24,7 @@ entradaDeDados.question("Digite o primeiro valor: ", function (valor1) {
         
 
        let mostrarCalculo 
-       console.log("O seu resultado da operação " + operador + "" + calculo)
+       console.log("O seu resultado da operação " + operador + " é: " + calculo)
     })
 
     })
