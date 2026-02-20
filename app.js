@@ -26,7 +26,7 @@ entradaDeDados.question("Digite o primeiro valor: ", function (valor1) {
         
 
        console.log(calculo.replace(",","."))
-       console.log("O seu resultado da operação " + operador + " é: " + calculo).
+       console.log("O seu resultado da operação " + operador + " é: " + calculo)
    
        
        
